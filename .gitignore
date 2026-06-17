@@ -1,0 +1,8 @@
+# Fichiers compiles (generes par make, inutiles sur GitHub)
+*.o
+snake
+snake.exe
+
+# Fichiers crees pendant le jeu
+sauvegarde.txt
+scores.txt
